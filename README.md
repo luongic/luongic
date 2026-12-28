@@ -1,68 +1,125 @@
+<div align="center">
 
-
-### Hi, wellcome to my git!
-
-<h1 align="left">I'm Luong, also call me Henley</h1>
-
-
-<img align="right" alt="Coder GIF" height=250 width=50% src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/200.gif" />
-
-### <h1 align="left"> ⊳ About me: </h1>
-
-- Sever: VIETNAM 🌍
-- ID: lehienluong ♎
-- Charactor: Human-Male ♂
-- StartDay: 24/09/2000 🕒
-- Role: Web Developer 💻
-- Level: Junior 🦾
-
-
-<hr>
-
-<h1 align="left">⊳ SKILLS :</h1>
-
-### FOR WORKING: 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TYPESCRIPT](https://img.shields.io/badge/typescript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/react-%2338B2AC.svg?style=for-the-badge&logo=react&logoColor=white)
-![ANGULAR](https://img.shields.io/badge/angular-DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![PHP](https://img.shields.io/badge/php-474A8A.svg?style=for-the-badge&logo=php&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)
-![MUI](https://img.shields.io/badge/mui-%23007FFF.svg?style=for-the-badge&logo=mui&logoColor=white)
-![GIT](https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-
-### KEEP LEARNING:
-![cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e)
-![PYTHON](https://img.shields.io/badge/python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-
-### TOOLS:
-![VISUAL STUDIO CODE](https://img.shields.io/badge/Visual%20Studio%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![POSTMAN](https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![UNITY REAL](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=Grey)
-![ADOBE AUDITION](https://img.shields.io/badge/ADOBE%20AUDITION-%239999FF.svg?style=for-the-badge&logo=adobe-audition&logoColor=white)
-![LIGHTROOM](https://img.shields.io/badge/Lightroom-%2331A8FF.svg?style=for-the-badge&logo=adobe-lightroom&logoColor=white)
-
-
-<hr/>
-<h1 align="left">
-⊳ Power Analytics</h1>
-
-<p>
-<a href="https://github.com/luongic">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=luongic&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
+<a href="https://luongic.github.io/web-arcade/">
+  <img src="https://luongic.github.io/web-arcade/art/og.jpg" alt="Web Arcade, a web collection by Lê Hiền Lương: pixel-art Saigon skyline at sunset" width="100%" />
 </a>
-</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=luongic&theme=dark&border_radius=5.1&date_format=j%2Fn%5B%2FY%5D&card_width=540&ring=7F3ACE&sideLabels=178600)](https://git.io/streak-stats)
+# Lê Hiền Lương · LUONGiC
 
-<p>
-<a href="https://github.com/luongic">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=luongic&layout=compact&langs_count=15&theme=midnight-purple"/>
-</a>
-</p>
+**Creative Front-end Playmaker · Team Leader · CRM Architect**
 
-[![trophy](https://trophygithubreadmelang.cybee.dpdns.org/?username=luongic&theme=flat)](https://github.com/ryo-ma/github-profile-trophy](https://trophygithubreadmelang.cybee.dpdns.org/))
+*"With great code comes great responsiveness."*
+
+[![Web Arcade](https://img.shields.io/badge/▶_PRESS_START-Web_Arcade-ffda56?style=for-the-badge&labelColor=1e1139)](https://luongic.github.io/web-arcade/)
+[![Profile](https://img.shields.io/badge/PLAYER-Profile-eb354a?style=for-the-badge&labelColor=1e1139)](https://luongic.github.io/mever/)
+[![Portfolio](https://img.shields.io/badge/TROPHY_ROOM-Portfolio-4440ca?style=for-the-badge&labelColor=1e1139)](https://luongic-porfolio.vercel.app/)
+
+</div>
+
+## <img src="https://luongic.github.io/web-arcade/art/luong.svg" width="32" alt="" /> Player card
+
+| | |
+|:--|:--|
+| **Player** | Lê Hiền Lương, also known as LUONGiC or Henley |
+| **Server** | Ho Chi Minh City, Vietnam |
+| **Class** | Team Leader / Web Developer at HanbiroSoft |
+| **XP** | 3.5+ years building enterprise CRM, design systems and interactive web |
+| **Training ground** | Ton Duc Thang University, B.Sc. Software Engineering |
+| **Best rank** | [#34 worldwide on CSSBattle](https://cssbattle.dev/player/luongleee) |
+| **Status** | 🟢 Open to collaborate |
+
+## 🕹️ Web Arcade: select a project
+
+Ten web projects, one arcade. Pick a cartridge below, or [walk the pixel streets of Saigon](https://luongic.github.io/web-arcade/#explore) to find them.
+
+<table>
+  <tr>
+    <td align="center" width="20%"><a href="https://luongic.github.io/web-design-styles/"><img src="https://luongic.github.io/web-arcade/art/styles.svg" width="64" alt="" /><br /><b>Web Design Styles</b></a><br /><sub>20 interactive design styles</sub></td>
+    <td align="center" width="20%"><a href="https://colorlab-gamma.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/color.svg" width="64" alt="" /><br /><b>Color Lab</b></a><br /><sub>Photo color correction</sub></td>
+    <td align="center" width="20%"><a href="https://luongic.github.io/stardew-wiki/"><img src="https://luongic.github.io/web-arcade/art/farm.svg" width="64" alt="" /><br /><b>Stardew Wiki</b></a><br /><sub>Recipes, map and farm tracker</sub></td>
+    <td align="center" width="20%"><a href="https://way-to-office.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/office.svg" width="64" alt="" /><br /><b>Way to Office</b></a><br /><sub>Which way to work today?</sub></td>
+    <td align="center" width="20%"><a href="https://pikachu-hsoft.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/match.svg" width="64" alt="" /><br /><b>Pikachu HSoft</b></a><br /><sub>Tile matching, solo or duel</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><a href="https://number-orbit-53vh.web.app/"><img src="https://luongic.github.io/web-arcade/art/orbit.svg" width="64" alt="" /><br /><b>Number Orbit</b></a><br /><sub>Find 1 to 40, dodge decoys</sub></td>
+    <td align="center" width="20%"><a href="https://kor-learning.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/maru.svg" width="64" alt="" /><br /><b>Maru</b></a><br /><sub>Learn Korean from Hangul up</sub></td>
+    <td align="center" width="20%"><a href="https://city-comparison.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/city.svg" width="64" alt="" /><br /><b>City Comparison</b></a><br /><sub>Vietnam in maps and charts</sub></td>
+    <td align="center" width="20%"><a href="https://luongic.github.io/HanKey/"><img src="https://luongic.github.io/web-arcade/art/hankey.svg" width="64" alt="" /><br /><b>HanKey</b></a><br /><sub>Korean ⇄ QWERTY keystrokes</sub></td>
+    <td align="center" width="20%"><a href="https://luongic.github.io/solarity-system-planet/"><img src="https://luongic.github.io/web-arcade/art/solar.svg" width="64" alt="" /><br /><b>Solar System</b></a><br /><sub>True-to-date 3D planets</sub></td>
+  </tr>
+</table>
+
+## 🏆 Trophy room
+
+| Project | Role | Built with |
+|:--|:--|:--|
+| [**OLMS**: uniform CRM & ERP](https://olms-fe.vercel.app) | Personal, full-stack | NestJS, React, Redis, BullMQ, MUI |
+| **Automotive CRM & Commerce** | HanbiroSoft, lead architect | Next.js, TypeScript, Zustand, Tailwind |
+| **BI System Dashboard** | HanbiroSoft, frontend | React, D3.js, Chart.js, MUI |
+| **Groupware New V3** | Hanbiro, senior frontend | React, Recoil, Socket.io, MUI |
+| [**GenZ Production**](https://genz-production.vercel.app/) | Production house website | Next.js, Ant Design |
+
+**Certificates:** [HackerRank React](https://www.hackerrank.com/certificates/894129fd9b89) · [HackerRank CSS](https://www.hackerrank.com/certificates/b41839f800cd)
+
+[See the full trophy room →](https://luongic-porfolio.vercel.app/#work)
+
+## ⚽ Tactical squad
+
+**Strikers** · languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-241b45?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-241b45?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-241b45?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-241b45?style=for-the-badge&logo=css&logoColor=1572B6)
+![PHP](https://img.shields.io/badge/PHP-241b45?style=for-the-badge&logo=php&logoColor=777BB4)
+
+**Midfield** · frameworks and libraries
+
+![React](https://img.shields.io/badge/React_%2F_React_Native-241b45?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-241b45?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-241b45?style=for-the-badge&logo=redux&logoColor=764ABC)
+![Zustand](https://img.shields.io/badge/Zustand-241b45?style=for-the-badge)
+![MUI](https://img.shields.io/badge/MUI-241b45?style=for-the-badge&logo=mui&logoColor=007FFF)
+![Ant Design](https://img.shields.io/badge/Ant_Design-241b45?style=for-the-badge&logo=antdesign&logoColor=0170FE)
+![Three.js](https://img.shields.io/badge/Three.js-241b45?style=for-the-badge&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-241b45?style=for-the-badge&logo=gsap&logoColor=88CE02)
+![D3.js](https://img.shields.io/badge/D3.js-241b45?style=for-the-badge&logo=d3&logoColor=F9A03C)
+
+**Defense** · tools, APIs and servers
+
+![Git](https://img.shields.io/badge/Git-241b45?style=for-the-badge&logo=git&logoColor=F05032)
+![GraphQL](https://img.shields.io/badge/GraphQL-241b45?style=for-the-badge&logo=graphql&logoColor=E10098)
+![Socket.io](https://img.shields.io/badge/Socket.io-241b45?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-241b45?style=for-the-badge&logo=apache&logoColor=D22128)
+
+## 📅 Career seasons
+
+- **2024 – now · Team Leader / Web Developer, HanbiroSoft.** Captain of the CRM division: frontend architecture, a shared design system, and React Native apps shipped to the App Store and Google Play.
+- **2022 – 2024 · Frontend Developer, Hanbiro Vietnam.** Led the move from legacy PHP apps to React and TypeScript, and built real-time chat, schedulers and data grids.
+- **2018 – 2022 · B.Sc. Software Engineering, Ton Duc Thang University.**
+
+## 📊 Scoreboard
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=luongic&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=241b45&title_color=ffda56&text_color=fff9df&icon_color=eb8f99" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=luongic&layout=compact&langs_count=8&hide_border=true&bg_color=241b45&title_color=ffda56&text_color=fff9df" alt="Most used languages" />
+
+[![GitHub streak](https://streak-stats.demolab.com?user=luongic&hide_border=true&background=241b45&ring=ffda56&fire=eb354a&currStreakLabel=ffda56&sideLabels=eb8f99&currStreakNum=fff9df&sideNums=fff9df&dates=d7d2ef)](https://git.io/streak-stats)
+
+[![GitHub trophies](https://trophygithubreadmelang.cybee.dpdns.org/?username=luongic&theme=flat)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+## 🎮 Insert coin to continue
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-eb354a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luongle249@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4440ca?style=for-the-badge)](https://www.linkedin.com/in/luongleee/)
+[![Instagram](https://img.shields.io/badge/Instagram-eb8f99?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/luongleee/)
+[![Facebook](https://img.shields.io/badge/Facebook-382973?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/luongic)
+
+<sub>Forged in code, tempered in pixels · Visca Barça</sub>
+
+</div>
