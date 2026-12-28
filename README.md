@@ -18,7 +18,7 @@
   <tr>
     <td><b>Player</b></td>
     <td>Lê Hiền Lương<br /><sub>also known as LUONGiC or Henley</sub></td>
-    <td rowspan="7" width="380" align="center"><img src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/200.gif" alt="Chick wearing headphones and typing code" width="356" /></td>
+    <td rowspan="7" width="388" align="center"><img src="assets/luong-99-bugs.gif" alt="Pixel-art Luong fixes 99 bugs, deploys, gets 127 bugs back, puts on sunglasses and says: It's a feature!" width="360" /></td>
   </tr>
   <tr>
     <td><b>Server</b></td>
