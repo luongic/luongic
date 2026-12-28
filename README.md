@@ -12,7 +12,7 @@
 
 </div>
 
-## <img src="https://luongic.github.io/web-arcade/art/luong.svg" width="32" alt="" /> Player card
+## <img src="assets/luong.gif" width="32" alt="" /> Player card
 
 <table>
   <tr>
