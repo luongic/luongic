@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://luongic.github.io/web-arcade/">
-  <img src="https://luongic.github.io/web-arcade/art/og.jpg" alt="Web Arcade, a web collection by Lê Hiền Lương: pixel-art Saigon skyline at sunset" width="100%" />
+  <img src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/200.gif" alt="Coder GIF" width="480" />
 </a>
 
 # Lê Hiền Lương · LUONGiC
 
-**Creative Front-end Playmaker · Team Leader · CRM Architect**
+**Creative Front-end Playmaker · Web Developer · CRM Architect**
 
 *"With great code comes great responsiveness."*
 
@@ -22,7 +22,7 @@
 |:--|:--|
 | **Player** | Lê Hiền Lương, also known as LUONGiC or Henley |
 | **Server** | Ho Chi Minh City, Vietnam |
-| **Class** | Team Leader / Web Developer at HanbiroSoft |
+| **Class** | Web Developer at HanbiroSoft |
 | **XP** | 3.5+ years building enterprise CRM, design systems and interactive web |
 | **Training ground** | Ton Duc Thang University, B.Sc. Software Engineering |
 | **Best rank** | [#34 worldwide on CSSBattle](https://cssbattle.dev/player/luongleee) |
@@ -54,7 +54,7 @@ Ten web projects, one arcade. Pick a cartridge below, or [walk the pixel streets
 | Project | Role | Built with |
 |:--|:--|:--|
 | [**OLMS**: uniform CRM & ERP](https://olms-fe.vercel.app) | Personal, full-stack | NestJS, React, Redis, BullMQ, MUI |
-| **Automotive CRM & Commerce** | HanbiroSoft, lead architect | Next.js, TypeScript, Zustand, Tailwind |
+| **Automotive CRM & Commerce** | HanbiroSoft, frontend architecture | Next.js, TypeScript, Zustand, Tailwind |
 | **BI System Dashboard** | HanbiroSoft, frontend | React, D3.js, Chart.js, MUI |
 | **Groupware New V3** | Hanbiro, senior frontend | React, Recoil, Socket.io, MUI |
 | [**GenZ Production**](https://genz-production.vercel.app/) | Production house website | Next.js, Ant Design |
@@ -94,8 +94,8 @@ Ten web projects, one arcade. Pick a cartridge below, or [walk the pixel streets
 
 ## 📅 Career seasons
 
-- **2024 – now · Team Leader / Web Developer, HanbiroSoft.** Captain of the CRM division: frontend architecture, a shared design system, and React Native apps shipped to the App Store and Google Play.
-- **2022 – 2024 · Frontend Developer, Hanbiro Vietnam.** Led the move from legacy PHP apps to React and TypeScript, and built real-time chat, schedulers and data grids.
+- **2024 – now · Web Developer, HanbiroSoft.** CRM products: frontend architecture, a shared design system, and React Native apps shipped to the App Store and Google Play.
+- **2022 – 2024 · Frontend Developer, Hanbiro Vietnam.** Migrated legacy PHP apps to React and TypeScript, and built real-time chat, schedulers and data grids.
 - **2018 – 2022 · B.Sc. Software Engineering, Ton Duc Thang University.**
 
 ## 📊 Scoreboard
