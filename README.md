@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://luongic.github.io/web-arcade/">
-  <img src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/200.gif" alt="Coder GIF" width="480" />
-</a>
-
 # Lê Hiền Lương · LUONGiC
 
 **Creative Front-end Playmaker · Web Developer · CRM Architect**
@@ -18,15 +14,37 @@
 
 ## <img src="https://luongic.github.io/web-arcade/art/luong.svg" width="32" alt="" /> Player card
 
-| | |
-|:--|:--|
-| **Player** | Lê Hiền Lương, also known as LUONGiC or Henley |
-| **Server** | Ho Chi Minh City, Vietnam |
-| **Class** | Web Developer at HanbiroSoft |
-| **XP** | 3.5+ years building enterprise CRM, design systems and interactive web |
-| **Training ground** | Ton Duc Thang University, B.Sc. Software Engineering |
-| **Best rank** | [#34 worldwide on CSSBattle](https://cssbattle.dev/player/luongleee) |
-| **Status** | 🟢 Open to collaborate |
+<table>
+  <tr>
+    <td><b>Player</b></td>
+    <td>Lê Hiền Lương<br /><sub>also known as LUONGiC or Henley</sub></td>
+    <td rowspan="7" width="380" align="center"><img src="https://media1.giphy.com/media/RbDKaczqWovIugyJmW/200.gif" alt="Chick wearing headphones and typing code" width="356" /></td>
+  </tr>
+  <tr>
+    <td><b>Server</b></td>
+    <td>Ho Chi Minh City, Vietnam</td>
+  </tr>
+  <tr>
+    <td><b>Class</b></td>
+    <td>Web Developer at HanbiroSoft</td>
+  </tr>
+  <tr>
+    <td><b>XP</b></td>
+    <td>3.5+ years<br /><sub>enterprise CRM, design systems, interactive web</sub></td>
+  </tr>
+  <tr>
+    <td><b>Training</b></td>
+    <td>Ton Duc Thang University<br /><sub>B.Sc. Software Engineering</sub></td>
+  </tr>
+  <tr>
+    <td><b>Best rank</b></td>
+    <td><a href="https://cssbattle.dev/player/luongleee">#34 worldwide on CSSBattle</a></td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>🟢 Open to collaborate</td>
+  </tr>
+</table>
 
 ## 🕹️ Web Arcade: select a project
 
