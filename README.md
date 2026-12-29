@@ -48,22 +48,26 @@
 
 ## 🕹️ Web Arcade: select a project
 
-Ten web projects, one arcade. Pick a cartridge below, or [walk the pixel streets of Saigon](https://luongic.github.io/web-arcade/#explore) to find them.
+Twelve web projects, one arcade. Pick a cartridge below, or [walk the pixel streets of Saigon](https://luongic.github.io/web-arcade/#explore) to find them.
 
 <table>
   <tr>
-    <td align="center" width="20%"><a href="https://luongic.github.io/web-design-styles/"><img src="https://luongic.github.io/web-arcade/art/styles.svg" width="64" alt="" /><br /><b>Web Design Styles</b></a><br /><sub>20 interactive design styles</sub></td>
-    <td align="center" width="20%"><a href="https://colorlab-gamma.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/color.svg" width="64" alt="" /><br /><b>Color Lab</b></a><br /><sub>Photo color correction</sub></td>
-    <td align="center" width="20%"><a href="https://luongic.github.io/stardew-wiki/"><img src="https://luongic.github.io/web-arcade/art/farm.svg" width="64" alt="" /><br /><b>Stardew Wiki</b></a><br /><sub>Recipes, map and farm tracker</sub></td>
-    <td align="center" width="20%"><a href="https://way-to-office.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/office.svg" width="64" alt="" /><br /><b>Way to Office</b></a><br /><sub>Which way to work today?</sub></td>
-    <td align="center" width="20%"><a href="https://pikachu-hsoft.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/match.svg" width="64" alt="" /><br /><b>Pikachu HSoft</b></a><br /><sub>Tile matching, solo or duel</sub></td>
+    <td align="center" width="25%"><a href="https://luongic.github.io/web-design-styles/"><img src="https://luongic.github.io/web-arcade/art/styles.svg" width="64" alt="" /><br /><b>Web Design Styles</b></a><br /><sub>20 interactive design styles</sub></td>
+    <td align="center" width="25%"><a href="https://colorlab-gamma.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/color.svg" width="64" alt="" /><br /><b>Color Lab</b></a><br /><sub>Photo color correction</sub></td>
+    <td align="center" width="25%"><a href="https://luongic.github.io/stardew-wiki/"><img src="https://luongic.github.io/web-arcade/art/farm.svg" width="64" alt="" /><br /><b>Stardew Wiki</b></a><br /><sub>Recipes, map and farm tracker</sub></td>
+    <td align="center" width="25%"><a href="https://way-to-office.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/office.svg" width="64" alt="" /><br /><b>Way to Office</b></a><br /><sub>Which way to work today?</sub></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><a href="https://number-orbit-53vh.web.app/"><img src="https://luongic.github.io/web-arcade/art/orbit.svg" width="64" alt="" /><br /><b>Number Orbit</b></a><br /><sub>Find 1 to 40, dodge decoys</sub></td>
-    <td align="center" width="20%"><a href="https://kor-learning.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/maru.svg" width="64" alt="" /><br /><b>Maru</b></a><br /><sub>Learn Korean from Hangul up</sub></td>
-    <td align="center" width="20%"><a href="https://city-comparison.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/city.svg" width="64" alt="" /><br /><b>City Comparison</b></a><br /><sub>Vietnam in maps and charts</sub></td>
-    <td align="center" width="20%"><a href="https://luongic.github.io/HanKey/"><img src="https://luongic.github.io/web-arcade/art/hankey.svg" width="64" alt="" /><br /><b>HanKey</b></a><br /><sub>Korean ⇄ QWERTY keystrokes</sub></td>
-    <td align="center" width="20%"><a href="https://luongic.github.io/solarity-system-planet/"><img src="https://luongic.github.io/web-arcade/art/solar.svg" width="64" alt="" /><br /><b>Solar System</b></a><br /><sub>True-to-date 3D planets</sub></td>
+    <td align="center" width="25%"><a href="https://pikachu-hsoft.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/match.svg" width="64" alt="" /><br /><b>Pikachu HSoft</b></a><br /><sub>Tile matching, solo or duel</sub></td>
+    <td align="center" width="25%"><a href="https://number-orbit-53vh.web.app/"><img src="https://luongic.github.io/web-arcade/art/orbit.svg" width="64" alt="" /><br /><b>Number Orbit</b></a><br /><sub>Find 1 to 40, dodge decoys</sub></td>
+    <td align="center" width="25%"><a href="https://kor-learning.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/maru.svg" width="64" alt="" /><br /><b>Maru</b></a><br /><sub>Learn Korean from Hangul up</sub></td>
+    <td align="center" width="25%"><a href="https://city-comparison.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/city.svg" width="64" alt="" /><br /><b>City Comparison</b></a><br /><sub>Vietnam in maps and charts</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://luongic.github.io/HanKey/"><img src="https://luongic.github.io/web-arcade/art/hankey.svg" width="64" alt="" /><br /><b>HanKey</b></a><br /><sub>Korean ⇄ QWERTY keystrokes</sub></td>
+    <td align="center" width="25%"><a href="https://luongic.github.io/solarity-system-planet/"><img src="https://luongic.github.io/web-arcade/art/solar.svg" width="64" alt="" /><br /><b>Solar System</b></a><br /><sub>True-to-date 3D planets</sub></td>
+    <td align="center" width="25%"><a href="https://sessio-training.vercel.app/"><img src="https://luongic.github.io/web-arcade/art/sessio.svg" width="64" alt="" /><br /><b>Sessio</b></a><br /><sub>Class schedules and attendance</sub></td>
+    <td align="center" width="25%"><a href="https://luongic.github.io/daymark/"><img src="https://luongic.github.io/web-arcade/art/daymark.svg" width="64" alt="" /><br /><b>DayMark</b></a><br /><sub>Color-coded, shareable calendar</sub></td>
   </tr>
 </table>
 
